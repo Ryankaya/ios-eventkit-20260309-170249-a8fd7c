@@ -1,0 +1,31 @@
+Command line invocation:
+    /Users/halilturankaya/Downloads/Xcode.app/Contents/Developer/usr/bin/xcodebuild -scheme ios-eventkit-20260309-170249-a8fd7c -project "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-eventkit-20260309-170249-a8fd7c/ios-eventkit-20260309-170249-a8fd7c.xcodeproj" -destination generic/platform=iOS -derivedDataPath "/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-eventkit-20260309-170249-a8fd7c/.DerivedData" build
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'ios-eventkit-20260309-170249-a8fd7c' in project 'ios-eventkit-20260309-170249-a8fd7c' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Users/halilturankaya/Downloads/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Users/halilturankaya/Downloads/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Users/halilturankaya/Downloads/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Users/halilturankaya/Downloads/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: a3d0b4e1bbf2fa87e4adafb708f89227
+Build description path: /Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-eventkit-20260309-170249-a8fd7c/.DerivedData/Build/Intermediates.noindex/XCBuildData/a3d0b4e1bbf2fa87e4adafb708f89227.xcbuilddata
+/Users/halilturankaya/Documents/Apps/Weekly Unique iOS Repo/ios-eventkit-20260309-170249-a8fd7c/ios-eventkit-20260309-170249-a8fd7c.xcodeproj: error: Signing for "ios-eventkit-20260309-170249-a8fd7c" requires a development team. Select a development team in the Signing & Capabilities editor. (in target 'ios-eventkit-20260309-170249-a8fd7c' from project 'ios-eventkit-20260309-170249-a8fd7c')

@@ -1,0 +1,28 @@
+name: ios-eventkit-20260309-170249-a8fd7c
+options:
+  minimumXcodeGenVersion: 2.38.0
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  base:
+    PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.ios-eventkit-20260309-170249-a8fd7c
+    PRODUCT_NAME: ios-eventkit-20260309-170249-a8fd7c
+    SWIFT_VERSION: "5.9"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_NSCalendarsFullAccessUsageDescription: "This app needs calendar access to show your upcoming events."
+targets:
+  ios-eventkit-20260309-170249-a8fd7c:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        INFOPLIST_FILE: Sources/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    scheme:
+      testTargets: []
