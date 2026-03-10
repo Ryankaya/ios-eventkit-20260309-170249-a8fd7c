@@ -5,7 +5,6 @@ options:
     iOS: "17.0"
 settings:
   base:
-    PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.ios-eventkit-20260309-170249-a8fd7c
     PRODUCT_NAME: ios-eventkit-20260309-170249-a8fd7c
     SWIFT_VERSION: "5.9"
     TARGETED_DEVICE_FAMILY: "1,2"
@@ -23,6 +22,7 @@ targets:
       base:
         INFOPLIST_FILE: Sources/Info.plist
         CODE_SIGN_STYLE: Automatic
-        DEVELOPMENT_TEAM: ""
+        DEVELOPMENT_TEAM: N3X2H33TR7
+        PRODUCT_BUNDLE_IDENTIFIER: com.ryankaya.eventkitagenda
     scheme:
       testTargets: []
