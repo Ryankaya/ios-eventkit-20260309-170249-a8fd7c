@@ -3,3 +3,5 @@ DerivedData/
 .DerivedData/
 build/
 *.xcuserstate
+
+.derived-data/
